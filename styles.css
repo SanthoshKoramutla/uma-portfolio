@@ -1,0 +1,317 @@
+:root {
+  color-scheme: light;
+  --blue: #0b3d6e;
+  --blue-deep: #072a4d;
+  --accent: #8ec0ea;
+  --ink: #1a1a1a;
+  --muted: #4d4d4d;
+  --paper: #eef3f8;
+  --card: #ffffff;
+  --chip: #dceaf6;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Roboto, "Avenir Next", "Segoe UI", sans-serif;
+  font-weight: 300;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+.wrap {
+  width: min(68rem, calc(100% - 2.5rem));
+  margin: 0 auto;
+}
+
+.banner {
+  width: 100%;
+  height: min(22rem, 42vw);
+  overflow: hidden;
+  background: var(--blue-deep);
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--blue);
+  color: #fff;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 0.9rem 0;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  text-decoration: none;
+}
+
+.brand-name {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.brand-role {
+  color: var(--accent);
+  font-family: "Josefin Slab", serif;
+  font-size: 0.95rem;
+}
+
+.pill-nav {
+  display: flex;
+  gap: 1.15rem;
+}
+
+.pill-nav a {
+  color: #fff;
+  font-family: "Josefin Slab", serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 13.5rem;
+  gap: 2.2rem;
+  align-items: center;
+  padding: 2.4rem 0 1.2rem;
+}
+
+.intro h1 {
+  margin: 0 0 0.35rem;
+  color: var(--blue);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.intro-role {
+  margin: 0 0 0.9rem;
+  color: var(--blue);
+  font-family: "Josefin Slab", serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.intro-copy p { margin: 0 0 0.9rem; }
+
+.pill {
+  display: inline-block;
+  padding: 0.45rem 1.05rem;
+  background: var(--blue);
+  color: #fff !important;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.intro-photo {
+  width: 13.5rem;
+  height: 13.5rem;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #d5e3f0;
+  box-shadow: 0 0 0 4px #fff, 0 0 0 6px var(--blue);
+}
+
+.intro-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+h2 {
+  margin: 0 0 1.2rem;
+  color: var(--blue);
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  margin: 0 0 0.55rem;
+  color: var(--blue);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+section { padding: 1.4rem 0 2.2rem; }
+
+#work,
+#resume,
+#contact {
+  scroll-margin-top: 5.5rem;
+}
+
+.note,
+.role-line,
+.stack {
+  color: var(--muted);
+}
+
+.case {
+  margin-bottom: 1.5rem;
+  padding: 1.2rem 1.2rem 1.1rem;
+  background: var(--card);
+}
+
+.case p { margin: 0 0 0.7rem; }
+
+.stack {
+  margin: 0 0 0.9rem;
+  font-size: 0.92rem;
+}
+
+.skills { text-align: center; }
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li {
+  padding: 0.45rem 0.95rem;
+  background: var(--chip);
+  color: var(--blue);
+  font-weight: 400;
+}
+
+.resume-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.resume-head h2 { margin: 0; }
+
+.resume-sheet {
+  padding: 1.6rem 1.5rem 1.4rem;
+  background: var(--card);
+}
+
+.resume-name {
+  margin: 0 0 0.35rem;
+  text-align: center;
+  font-size: 1.35rem;
+}
+
+.resume-contact {
+  margin: 0 0 1.2rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.resume-contact a { color: var(--blue); }
+
+.resume-sheet h4 {
+  margin: 1.15rem 0 0.45rem;
+  color: var(--blue);
+  font-size: 1.05rem;
+}
+
+.resume-sheet h5 {
+  margin: 0.95rem 0 0.15rem;
+  font-size: 1rem;
+}
+
+.resume-meta {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.resume-sheet p { margin: 0 0 0.45rem; }
+
+.resume-sheet ul {
+  margin: 0 0 0.4rem;
+  padding-left: 1.2rem;
+}
+
+.resume-sheet li { margin: 0.28rem 0; }
+
+video {
+  display: block;
+  width: 100%;
+  max-height: 32rem;
+  object-fit: contain;
+  background: #111;
+}
+
+.contact {
+  margin-top: 1.5rem;
+  padding: 3.2rem 0 3.6rem;
+  background: var(--blue);
+  color: #fff;
+}
+
+.contact h2 { color: var(--accent); }
+
+.contact-name { margin: 1rem 0 0.4rem; font-weight: 400; }
+
+.contact p { margin: 0.3rem 0; }
+
+.contact a { color: #fff; }
+
+@media (max-width: 800px) {
+  .banner { height: 12.5rem; }
+
+  .topbar,
+  .intro {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .topbar { justify-items: start; }
+
+  .pill-nav { flex-wrap: wrap; }
+
+  .intro-photo {
+    width: 10.5rem;
+    height: 10.5rem;
+    justify-self: start;
+  }
+
+  .resume-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #work,
+  #resume,
+  #contact {
+    scroll-margin-top: 8.75rem;
+  }
+
+  video { max-height: none; }
+}

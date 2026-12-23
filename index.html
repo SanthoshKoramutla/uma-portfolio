@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uma Sankar Santhosh Koramutla — AI Automation Engineer</title>
+  <meta name="description" content="AI Automation Engineer. Booking, lead scoring, and analytics work, with screen recordings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Slab:wght@600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=15">
+</head>
+<body>
+  <div class="banner">
+    <img src="work/banner.jpg" alt="Desk with two screens labeled AI Engineer">
+  </div>
+
+  <header class="site-header">
+    <div class="topbar wrap">
+      <a class="brand" href="#top">
+        <span class="brand-name">Uma Sankar Santhosh Koramutla</span>
+        <span class="brand-role">AI Automation Engineer</span>
+      </a>
+      <nav class="pill-nav">
+        <a href="#work">Work</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="intro wrap">
+      <div class="intro-copy">
+        <h1>Uma Sankar Santhosh Koramutla</h1>
+        <p class="intro-role">AI Automation Engineer</p>
+        <p>5 years of experience across data, analytics, and production automation. Since 2024, I independently design automation solutions, use Claude Code and Cursor to build AI agents, and deploy repeatable processes as n8n workflows.</p>
+      </div>
+      <div class="intro-photo">
+        <img src="work/linkedin-profile.png" alt="Uma Sankar Santhosh Koramutla">
+      </div>
+    </section>
+
+    <section class="wrap" id="work">
+      <h2>Work</h2>
+
+      <article class="case">
+        <h3>HVAC booking</h3>
+        <p>A customer request triggers an n8n workflow. It reads Google Calendar availability, creates the appointment, writes it to Supabase, and emails a confirmation to the customer plus an alert to the owner.</p>
+        <p class="stack">n8n · webhooks · Google Calendar · Supabase · email</p>
+        <video controls preload="none" playsinline poster="work/hvac.jpg?v=2">
+          <source src="work/hvac.mp4?v=2" type="video/mp4">
+        </video>
+      </article>
+
+      <article class="case">
+        <h3>Lead Qualifier</h3>
+        <p>A new Google Sheets row triggers n8n. Claude scores the request on services, budget, and timeline, then posts the qualified lead to Slack and sends the details by Gmail.</p>
+        <p class="stack">n8n · Google Sheets · Claude · Slack · Gmail</p>
+        <video controls preload="none" playsinline poster="work/qualifier.jpg?v=2">
+          <source src="work/qualifier.mp4?v=2" type="video/mp4">
+        </video>
+      </article>
+
+      <article class="case">
+        <h3>BrewIQ</h3>
+        <p>A coffee-shop owner asks a sales question in plain English. Claude turns it into SQL against the shop data and returns the answer as a table.</p>
+        <p class="stack">n8n · Claude · webhooks · Supabase</p>
+        <video controls preload="none" playsinline poster="work/brewiq.jpg">
+          <source src="work/brewiq.mp4" type="video/mp4">
+        </video>
+      </article>
+    </section>
+
+    <section class="skills wrap">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>n8n</li>
+        <li>Python</li>
+        <li>Claude</li>
+        <li>ChatGPT</li>
+        <li>Claude Code</li>
+        <li>Cursor</li>
+        <li>REST APIs</li>
+        <li>Webhooks</li>
+        <li>Google Sheets</li>
+        <li>Gmail</li>
+        <li>Google Calendar</li>
+        <li>Slack</li>
+        <li>Supabase</li>
+        <li>SQL</li>
+        <li>JavaScript</li>
+        <li>Prompt engineering</li>
+      </ul>
+    </section>
+
+    <section class="wrap" id="resume">
+      <div class="resume-head">
+        <h2>Resume</h2>
+        <a class="pill" href="brightbeam-resume.docx" download>Download resume</a>
+      </div>
+      <article class="resume-sheet">
+        <h3 class="resume-name">Uma Sankar Santhosh Koramutla</h3>
+        <p class="resume-contact">+91 8978021742 · <a href="mailto:koramutla5038@gmail.com">koramutla5038@gmail.com</a> · <a href="https://www.linkedin.com/in/ussk/">LinkedIn</a> · Remote (India)</p>
+
+        <h4>Professional Summary</h4>
+        <p>AI Automation Engineer with 5 years of experience across data, analytics, and production automation. Since 2024, independently designs automation solutions, uses Claude Code and Cursor to build AI agents, and deploys repeatable processes as n8n workflows. Automated daily monitoring of 214 mailboxes for HR, writing send, bounce, and status to a sheet and posting a Slack alert when the numbers drop.</p>
+
+        <h4>Technical Skills</h4>
+        <p><strong>Core (production):</strong> Python, n8n, Claude API (Anthropic), OpenAI API, ChatGPT, prompt engineering, workflow automation, REST APIs &amp; webhooks, Supabase (PostgreSQL), MySQL, Google BigQuery, Git, self-hosted VPS</p>
+        <p><strong>Automation &amp; integrations:</strong> Google Sheets, Gmail API, Google Calendar, Twilio, WhatsApp Business API, Slack, Node.js, JavaScript, GCP service accounts</p>
+        <p><strong>Data &amp; analytics:</strong> SQL (CTEs, window functions), pandas, Power BI, Tableau, Apache Airflow, data validation</p>
+        <p><strong>AI-assisted / agentic delivery:</strong> Claude Code, Cursor, plan-mode agent workflows (markdown specs, scripts, and tool connections), script-to-n8n productization</p>
+        <p><strong>Also used:</strong> Docker, GCP, Azure, Make.com, Zapier, scikit-learn</p>
+
+        <h4>Professional Experience</h4>
+
+        <h5>AI Engineer — One Eagle Advisory</h5>
+        <p class="resume-meta">Beaverton, OR (Remote) | Jan 2026 – Present</p>
+        <ul>
+          <li>Shipped 20 production n8n workflows (forms, schedules, Gmail delivery, JavaScript Code nodes, SaaS APIs) that the team runs daily, replacing one-off scripts.</li>
+          <li>Automated daily monitoring of 214 mailboxes for HR, a scheduled n8n job writes send, bounce, and status to Google Sheets and posts a Slack alert when the numbers drop, saving ~4 hours/day of manual monitoring.</li>
+          <li>Documented the workflows and agents on a sheet the team can use, with how to run each webform, how to handle a minor error, and how to turn the workflow off when it breaks until it can be fixed.</li>
+          <li>Automated the review of each contact file with an n8n workflow built in Cursor that flags a company name split across the name columns or an email that does not match the contact, then returns a highlighted Excel for review via Gmail, replacing manual checks of 10–15 files by hand each day.</li>
+          <li>Automated setup of an outbound sequence with an n8n workflow built in Cursor, an update on the Google Sheet triggers the workflow, which prepares the sequence and the contact list from the right email template, writes the link back to the sheet, and leaves the send for a teammate to check first.</li>
+          <li>Automated the email-list upload for an outbound campaign with an n8n workflow built in Cursor, a status mark on the Google Sheet triggers the workflow, which reads the tab named on that row and uploads the first name and email columns into Reply.io, and writes the status back to the sheet, replacing the manual switch between the sheet and Reply.io.</li>
+          <li>Built a file-split workflow in n8n the team runs on a file or a sheet of about 25k rows, they choose a filter such as state or industry, and the workflow returns one workbook with a separate tab for each value, replacing 2–4 hand-built files a week.</li>
+          <li>Built an n8n pipeline that cleans uploaded contact exports and loads about 1.1M contacts into BigQuery through a GCP service account, replacing about $700 a month in storage costs, with the history still searchable.</li>
+          <li>Built a self-serve export in n8n, a manager picks filters on a form, the workflow queries BigQuery, and emails the matching file, used 3–4 times a week with no SQL required.</li>
+        </ul>
+
+        <h5>AI Automation Engineer — Dhinova AI</h5>
+        <p class="resume-meta">Remote | Jul 2025 – Dec 2025 · Freelance</p>
+        <ul>
+          <li>Automated lead qualification using n8n for an HVAC client, a new Google Form row in Google Sheets triggers Claude to qualify the request, Qualified lead gets details via WhatsApp and Gmail, and the team is alerted on Slack for qualified lead, with no manual handoff.</li>
+          <li>Automated lead scoring of each new request using n8n for Dhinova AI services, Claude scores the Google Sheets row on services, budget, and timeline, then the workflow posts the qualified lead's details to Slack and sends them by Gmail.</li>
+          <li>Automated appointment booking using n8n on authenticated webhooks for an HVAC client, a customer request triggers the workflow, which reads live Google Calendar availability, creates the appointment, writes it to Supabase, and emails a confirmation to the customer plus an alert to the owner.</li>
+          <li>Built an n8n document-processing pipeline on an authenticated upload webhook, a user uploads spreadsheets and supplier PDF invoices, the workflow processes each spreadsheet and Claude extracts the vendor, date, totals, and line items from each PDF, and both are stored as structured tables in Supabase, replacing the manual ETL for business owners.</li>
+        </ul>
+
+        <h5>Data Analyst — A3J Group</h5>
+        <p class="resume-meta">Tampa, FL (Remote) | Apr 2024 – Mar 2025</p>
+        <ul>
+          <li>Gathered requirements from business users and technical teams, then aligned local and regional stakeholders on business logic, data definitions, and KPI frameworks before building reporting solutions.</li>
+          <li>Built and maintained automated ETL pipelines with Cloud Composer (Apache Airflow) and Dataflow to ingest IBM Maximo IoT/sensor data, landing raw files in Cloud Storage and loading curated tables into BigQuery, improving processing efficiency by ~35%.</li>
+          <li>Wrote advanced BigQuery SQL (window functions, CTEs, aggregates) on large asset-performance and inventory datasets to surface KPIs and root-cause reports that reduced maintenance costs by 10%.</li>
+          <li>Designed and maintained Power BI dashboards on asset performance, cost, and inventory for business stakeholders, improving operational visibility by 25%.</li>
+          <li>Built Python predictive models (pandas, NumPy, scikit-learn) on IoT sensor data to forecast equipment failures and optimize maintenance schedules.</li>
+          <li>Built a chatbot on the OpenAI API for IBM Maximo support answers in plain English or returns Maximo code and scripts, fine-tuned on the company knowledge base, the database, and hundreds of IBM Q&amp;A and solutions pages.</li>
+        </ul>
+
+        <h5>Data Analyst Intern — Pioneer</h5>
+        <p class="resume-meta">USA | Dec 2023 – Feb 2024</p>
+        <ul>
+          <li>Ran ad-hoc analysis on customer datasets in Excel (PivotTables, VLOOKUP, macros) to validate data integrity and produce stakeholder reports.</li>
+          <li>Designed MySQL schemas and SQL queries (joins, aggregates) to analyze customer behavior, including top spenders by location, time period, and interaction frequency.</li>
+          <li>Built Tableau dashboards (bar and line charts) to visualize customer metrics for data-driven team decisions.</li>
+        </ul>
+
+        <h5>Junior Data Analyst — Tata Consultancy Services</h5>
+        <p class="resume-meta">Hyderabad, India | Sep 2018 – Dec 2020</p>
+        <ul>
+          <li>Collaborated with stakeholders to gather and document functional requirements so analytics work stayed aligned with organizational goals.</li>
+          <li>Implemented a CRM data-mapping integration that improved data accessibility by 45% across teams.</li>
+          <li>Wrote complex SQL for customer-behavior exploration that supported a 45% uptick in user engagement.</li>
+          <li>Tuned SQL queries with indexing and optimization, cutting runtime from 95s to 52s.</li>
+          <li>Built Power BI DAX measures for engagement KPIs (UAC, CLV, churn) and shipped ad-hoc reports plus real-time dashboards in Power BI and Tableau for instant stakeholder KPI access.</li>
+          <li>Coordinated cross-functional delivery via Jira and Slack so projects stayed on scope and timeline.</li>
+        </ul>
+
+        <h4>Education</h4>
+        <p><strong>Master of Science — Business Analysis and Information Systems</strong><br>University of South Florida, Tampa, FL | Aug 2021 – May 2023</p>
+        <p><strong>Bachelor of Technology — Computer Science</strong><br>Jawaharlal Nehru Technological University, Hyderabad, India | Sep 2014 – May 2018</p>
+      </article>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="contact-name">Uma Sankar Santhosh Koramutla</p>
+        <p><a href="mailto:koramutla5038@gmail.com">koramutla5038@gmail.com</a></p>
+        <p><a href="https://www.linkedin.com/in/ussk/">linkedin.com/in/ussk</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,5 +1,5 @@
-# BrightBeam portfolio
+# Uma Sankar Santhosh Koramutla
 
-One-page portfolio for the BrightBeam AI Automations Lead application.
+One-page portfolio.
 
-Live: https://santhoshkoramutla.github.io/brightbeam-portfolio/
+Live: https://santhoshkoramutla.github.io/uma-portfolio/
